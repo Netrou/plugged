@@ -7,7 +7,7 @@ using namespace juce;
 struct Plugged : AudioProcessor {
     AudioProcessorValueTreeState state;
     std::map<String,std::atomic<float>*> raw;
-    AutoTune tune; Env comp,gate,gateDet,ess; Biquad essHp,eq[3],geq[7]; Delay d1,d2; Reverb rev;
+    AutoTune tune; Env comp,gate,gateDet,ess; Biquad essHp,eq[3],geq[7]; Delay d1,d2; ::Reverb rev;
     double fs=44100; float gateGain=1;
 
     static AudioProcessorValueTreeState::ParameterLayout layout(){
