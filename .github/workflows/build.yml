@@ -1,0 +1,13 @@
+name: Compiler Plugged VST
+on: [push, workflow_dispatch]
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cmake -B build -A x64
+      - run: cmake --build build --config Release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Plugged-VST-Windows
+          path: build/Plugged_artefacts/Release/VST3
