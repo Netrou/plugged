@@ -1,0 +1,11 @@
+PLUGGED VST - obtenir le plugin (environ 15 min, gratuit)
+1. Crée un compte sur github.com puis un nouveau dépôt (New repository).
+2. Dézippe ce dossier. Sur le dépôt : "uploading an existing file", puis glisse
+   TOUT le contenu (Source, CMakeLists.txt, et le dossier .github). Commit.
+3. Onglet Actions : attends la coche verte, ouvre la compilation,
+   télécharge "Plugged-VST-Windows" et dézippe.
+4. Copie "Plugged VST.vst3" (le dossier entier) dans
+   C:\Program Files\Common Files\VST3
+5. FL Studio : Options > Manage plugins > Find installed plugins.
+   Ajoute Plugged VST sur la piste mixer de ta voix.
+Croix rouge dans Actions ? Copie-moi le message d'erreur.
